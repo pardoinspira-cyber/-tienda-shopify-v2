@@ -14,6 +14,11 @@ snippets/    Fragmentos de código Liquid reutilizables
 templates/   Plantillas de página (product, collection, cart, etc.)
 ```
 
+## Tienda conectada
+
+- **Dominio:** `joyroomperu.myshopify.com`
+- **Admin:** https://admin.shopify.com/store/joyroomperu
+
 ## Requisitos previos
 
 - [Node.js](https://nodejs.org/) 18.20 o superior
@@ -28,19 +33,20 @@ templates/   Plantillas de página (product, collection, cart, etc.)
    npm install
    ```
 
-2. Iniciar sesión con Shopify CLI (abre el navegador para autenticar):
+2. Autenticar sin navegador con un token de **Theme Access** (recomendado para CI/entornos remotos como este):
 
-   ```sh
-   npx shopify auth login
-   ```
+   1. En el admin de la tienda, ve a [Configuración → Apps y canales de venta](https://admin.shopify.com/store/joyroomperu/settings/apps) e instala la app gratuita **Theme Access**.
+   2. Dentro de la app, genera un token (empieza con `shptka_...`).
+   3. Copia `.env.example` a `.env` y pega el token en `SHOPIFY_CLI_THEME_TOKEN` (el archivo `.env` está en `.gitignore`, nunca se sube al repo). En un entorno remoto (Claude Code on the web, CI, etc.), configura `SHOPIFY_CLI_THEME_TOKEN` como variable de entorno/secreto de la plataforma en lugar de un archivo `.env`.
+   4. Con la variable exportada en la sesión, los comandos de tema (`dev`, `push`, `pull`, `list`, `open`) funcionan sin pedir login interactivo.
 
-3. Conectar el tema con la tienda y arrancar el servidor de desarrollo (sincroniza cambios en vivo y crea una vista previa):
+   Alternativa: si prefieres autenticar de forma interactiva desde tu máquina local, corre `npx shopify auth login` (abre el navegador) — no funciona en este entorno remoto sin navegador.
+
+3. Arrancar el servidor de desarrollo (sincroniza cambios en vivo y crea una vista previa sobre un tema de desarrollo, sin afectar el tema publicado):
 
    ```sh
    npm run dev
    ```
-
-   La primera vez te pedirá elegir la tienda (`store.myshopify.com`) y el tema con el que trabajar.
 
 ## Scripts disponibles
 
@@ -61,6 +67,10 @@ templates/   Plantillas de página (product, collection, cart, etc.)
 2. Ejecutar `npm run dev` para desarrollar con vista previa en vivo contra un tema de desarrollo (no afecta el tema publicado).
 3. Ejecutar `npm run check` antes de subir cambios para detectar errores de Liquid.
 4. Usar `npm run push` (o publicar desde el admin de Shopify) cuando el cambio esté listo.
+
+## Dropshipping
+
+La checklist de configuración de la tienda para el modelo de dropshipping (envío, políticas, impuestos, moneda) está en [`docs/configuracion-tienda-dropshipping.md`](./docs/configuracion-tienda-dropshipping.md). Son ajustes del Admin de Shopify, no del código del tema.
 
 ## Licencia
 

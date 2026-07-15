@@ -4,14 +4,14 @@
   "private": true,
   "description": "Tema personalizado de Shopify para la tienda (basado en Dawn)",
   "scripts": {
-    "dev": "shopify theme dev",
-    "push": "shopify theme push",
-    "pull": "shopify theme pull",
+    "dev": "shopify theme dev --store=joyroomperu.myshopify.com",
+    "push": "shopify theme push --store=joyroomperu.myshopify.com",
+    "pull": "shopify theme pull --store=joyroomperu.myshopify.com",
     "check": "shopify theme check",
     "check:fix": "shopify theme check --auto-correct",
     "format": "prettier --write \"**/*.{liquid,json,js,css,scss}\"",
-    "list": "shopify theme list",
-    "open": "shopify theme open"
+    "list": "shopify theme list --store=joyroomperu.myshopify.com",
+    "open": "shopify theme open --store=joyroomperu.myshopify.com"
   },
   "devDependencies": {
     "@shopify/cli": "^4.5.1",
