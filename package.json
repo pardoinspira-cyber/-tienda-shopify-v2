@@ -1,0 +1,25 @@
+{
+  "name": "tienda-shopify-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tema personalizado de Shopify para la tienda (basado en Dawn)",
+  "scripts": {
+    "dev": "shopify theme dev",
+    "push": "shopify theme push",
+    "pull": "shopify theme pull",
+    "check": "shopify theme check",
+    "check:fix": "shopify theme check --auto-correct",
+    "format": "prettier --write \"**/*.{liquid,json,js,css,scss}\"",
+    "list": "shopify theme list",
+    "open": "shopify theme open"
+  },
+  "devDependencies": {
+    "@shopify/cli": "^4.5.1",
+    "@shopify/prettier-plugin-liquid": "^1.10.3",
+    "@shopify/theme-check-node": "^3.27.0",
+    "prettier": "^3.9.5"
+  },
+  "engines": {
+    "node": ">=18.20.0"
+  }
+}
