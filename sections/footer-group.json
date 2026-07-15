@@ -4,8 +4,29 @@
   "sections": {
     "footer": {
       "type": "footer",
-      "blocks": {},
-      "block_order": [],
+      "blocks": {
+        "footer-brand": {
+          "type": "brand_information",
+          "settings": {
+            "show_social": true
+          }
+        },
+        "footer-links": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Ayuda",
+            "menu": "footer"
+          }
+        },
+        "footer-contact": {
+          "type": "text",
+          "settings": {
+            "heading": "Atención al cliente",
+            "subtext": "<p>Escríbenos por WhatsApp o correo y te respondemos en menos de 24 horas.</p>"
+          }
+        }
+      },
+      "block_order": ["footer-brand", "footer-links", "footer-contact"],
       "settings": {
         "color_scheme": "scheme-1",
         "newsletter_enable": true,
@@ -22,7 +43,5 @@
       }
     }
   },
-  "order": [
-    "footer"
-  ]
+  "order": ["footer"]
 }

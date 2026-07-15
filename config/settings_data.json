@@ -6,61 +6,61 @@
       "color_schemes": {
         "scheme-1": {
           "settings": {
-            "background": "#FFFFFF",
+            "background": "#FBF7F2",
             "background_gradient": "",
-            "text": "#121212",
-            "button": "#121212",
-            "button_label": "#FFFFFF",
-            "secondary_button_label": "#121212",
-            "shadow": "#121212"
+            "text": "#231F20",
+            "button": "#1A1A1A",
+            "button_label": "#FBF7F2",
+            "secondary_button_label": "#1A1A1A",
+            "shadow": "#231F20"
           }
         },
         "scheme-2": {
           "settings": {
-            "background": "#F3F3F3",
+            "background": "#F1E6DD",
             "background_gradient": "",
-            "text": "#121212",
-            "button": "#121212",
-            "button_label": "#F3F3F3",
-            "secondary_button_label": "#121212",
-            "shadow": "#121212"
+            "text": "#231F20",
+            "button": "#1A1A1A",
+            "button_label": "#F1E6DD",
+            "secondary_button_label": "#1A1A1A",
+            "shadow": "#231F20"
           }
         },
         "scheme-3": {
           "settings": {
-            "background": "#242833",
+            "background": "#1E1B18",
             "background_gradient": "",
-            "text": "#FFFFFF",
-            "button": "#FFFFFF",
-            "button_label": "#000000",
-            "secondary_button_label": "#FFFFFF",
-            "shadow": "#121212"
+            "text": "#F5EFE6",
+            "button": "#C8A45C",
+            "button_label": "#1E1B18",
+            "secondary_button_label": "#F5EFE6",
+            "shadow": "#000000"
           }
         },
         "scheme-4": {
           "settings": {
-            "background": "#121212",
+            "background": "#141212",
             "background_gradient": "",
-            "text": "#FFFFFF",
-            "button": "#FFFFFF",
-            "button_label": "#121212",
-            "secondary_button_label": "#FFFFFF",
-            "shadow": "#121212"
+            "text": "#F5EFE6",
+            "button": "#F5EFE6",
+            "button_label": "#141212",
+            "secondary_button_label": "#F5EFE6",
+            "shadow": "#000000"
           }
         },
         "scheme-5": {
           "settings": {
-            "background": "#334FB4",
+            "background": "#2F4538",
             "background_gradient": "",
-            "text": "#FFFFFF",
-            "button": "#FFFFFF",
-            "button_label": "#334FB4",
-            "secondary_button_label": "#FFFFFF",
-            "shadow": "#121212"
+            "text": "#F5EFE6",
+            "button": "#C8A45C",
+            "button_label": "#2F4538",
+            "secondary_button_label": "#F5EFE6",
+            "shadow": "#000000"
           }
         }
       },
-      "type_header_font": "assistant_n4",
+      "type_header_font": "playfair_display_n4",
       "heading_scale": 100,
       "type_body_font": "assistant_n4",
       "body_scale": 100,
@@ -155,8 +155,8 @@
       "badge_corner_radius": 40,
       "sale_badge_color_scheme": "scheme-4",
       "sold_out_badge_color_scheme": "scheme-3",
-      "brand_headline": "",
-      "brand_description": "<p></p>",
+      "brand_headline": "Joy Room Perú",
+      "brand_description": "<p>Joyería y accesorios curados para realzar tu estilo, con envíos a todo el Perú.</p>",
       "brand_image_width": 100,
       "social_twitter_link": "",
       "social_facebook_link": "",

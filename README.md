@@ -18,6 +18,7 @@ templates/   Plantillas de página (product, collection, cart, etc.)
 
 - **Dominio:** `joyroomperu.myshopify.com`
 - **Admin:** https://admin.shopify.com/store/joyroomperu
+- **Sincronización:** el tema está conectado vía *Connect from GitHub* a la rama `claude/shopify-project-setup-qd0smn` de este repo — cada push a esa rama actualiza el tema en la tienda automáticamente, sin necesidad de `theme push` manual.
 
 ## Requisitos previos
 
@@ -70,7 +71,22 @@ templates/   Plantillas de página (product, collection, cart, etc.)
 
 ## Dropshipping
 
-La checklist de configuración de la tienda para el modelo de dropshipping (envío, políticas, impuestos, moneda) está en [`docs/configuracion-tienda-dropshipping.md`](./docs/configuracion-tienda-dropshipping.md). Son ajustes del Admin de Shopify, no del código del tema.
+- La checklist de configuración de la tienda para el modelo de dropshipping (envío, políticas, impuestos, moneda) está en [`docs/configuracion-tienda-dropshipping.md`](./docs/configuracion-tienda-dropshipping.md). Son ajustes del Admin de Shopify, no del código del tema.
+- Para publicar tu primer producto, sigue [`docs/subir-producto.md`](./docs/subir-producto.md) (importación por CSV, sin necesidad de tokens adicionales).
+
+## Diseño de la home
+
+El home (`templates/index.json`) y la paleta/tipografía (`config/settings_data.json`) ya están personalizados con una identidad provisional para Joy Room Perú (paleta cálida marfil/negro/dorado, tipografía Playfair Display + Assistant) y estas secciones:
+
+1. Hero con mensaje de marca
+2. Barra de confianza (envío, pago contra entrega, cambios, WhatsApp)
+3. Colección destacada ("Los favoritos")
+4. Historia de marca
+5. Producto destacado
+6. Preguntas frecuentes
+7. Captura de newsletter con descuento
+
+El logo, las imágenes de producto y los íconos de la barra de confianza son reemplazables desde el editor de temas (Shopify no permite subir archivos de imagen por API/CLI de tema) — mientras tanto se muestra el nombre de la tienda como texto con la tipografía elegida.
 
 ## Licencia
 
