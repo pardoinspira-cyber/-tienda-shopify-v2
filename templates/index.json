@@ -21,7 +21,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "Comprar ahora",
-            "button_link_1": "shopify://collections/all",
+            "button_link_1": "shopify://products/crema-facial-envisha-retinol-colageno-antiarrugas-hidratacion-profunda-y-blanqueamiento",
             "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -177,7 +177,7 @@
             "heading": "Crema Facial Retinol + Colágeno ENVISHA",
             "text": "<p>Reduce arrugas, hidrata en profundidad y despareja el tono de la piel. Fórmula ligera de absorción rápida, apta para todo tipo de piel y uso unisex.</p>",
             "button_label": "Comprar ahora",
-            "button_link": "shopify://collections/all"
+            "button_link": "shopify://products/crema-facial-envisha-retinol-colageno-antiarrugas-hidratacion-profunda-y-blanqueamiento"
           }
         }
       },

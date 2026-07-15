@@ -94,7 +94,7 @@ El producto de la tienda es la **Crema Facial ENVISHA Retinol + Colágeno** (cui
 
 El logo y las imágenes de producto/íconos son reemplazables desde el editor de temas (Shopify no permite subir archivos de imagen por API/CLI de tema) — mientras tanto se muestra el nombre de la tienda como texto con la tipografía elegida.
 
-**Pendiente:** no tengo el handle/URL exacto del producto ya publicado, así que los botones "Comprar ahora" de la home enlazan de forma segura a `shopify://collections/all` en vez de al producto directo — pásame el handle (o la URL del producto en el admin) para enlazarlo directo.
+Los botones "Comprar ahora" de la home (hero y producto destacado) enlazan directo al producto publicado: `crema-facial-envisha-retinol-colageno-antiarrugas-hidratacion-profunda-y-blanqueamiento`.
 
 ## Licencia
 
