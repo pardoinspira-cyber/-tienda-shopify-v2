@@ -72,21 +72,29 @@ templates/   Plantillas de página (product, collection, cart, etc.)
 ## Dropshipping
 
 - La checklist de configuración de la tienda para el modelo de dropshipping (envío, políticas, impuestos, moneda) está en [`docs/configuracion-tienda-dropshipping.md`](./docs/configuracion-tienda-dropshipping.md). Son ajustes del Admin de Shopify, no del código del tema.
-- Para publicar tu primer producto, sigue [`docs/subir-producto.md`](./docs/subir-producto.md) (importación por CSV, sin necesidad de tokens adicionales).
+- Para publicar un producto adicional más adelante, sigue [`docs/subir-producto.md`](./docs/subir-producto.md) (importación por CSV, sin necesidad de tokens adicionales). El primer producto (Crema Facial ENVISHA Retinol + Colágeno) ya está publicado directamente en el Admin.
 
-## Diseño de la home
+## Diseño de la tienda
 
-El home (`templates/index.json`) y la paleta/tipografía (`config/settings_data.json`) ya están personalizados con una identidad provisional para Joy Room Perú (paleta cálida marfil/negro/dorado, tipografía Playfair Display + Assistant) y estas secciones:
+El producto de la tienda es la **Crema Facial ENVISHA Retinol + Colágeno** (cuidado de la piel/belleza), así que la identidad visual y el copy de la home y de la página de producto están alineados a eso — no a joyería ni a un producto de bienestar/fitness genérico.
 
-1. Hero con mensaje de marca
-2. Barra de confianza (envío, pago contra entrega, cambios, WhatsApp)
-3. Colección destacada ("Los favoritos")
-4. Historia de marca
-5. Producto destacado
-6. Preguntas frecuentes
+`templates/index.json` y la paleta/tipografía (`config/settings_data.json`) usan una identidad de "belleza clínica": fondo blanco/azul hielo, texto azul marino, acentos en azul marino profundo (`#1B3A5C`) y blush (`#D98E9E`), tipografía Poppins (títulos) + Assistant (cuerpo). Secciones de la home:
+
+1. Hero con mensaje de marca y CTA de compra
+2. Producto destacado (la crema ENVISHA, con su beneficio principal)
+3. Barra de confianza (envío, pago contra entrega, cambios, WhatsApp)
+4. Colección destacada ("Los favoritos")
+5. Historia de marca
+6. Preguntas frecuentes (incluye una sobre tipo de piel)
 7. Captura de newsletter con descuento
 
-El logo, las imágenes de producto y los íconos de la barra de confianza son reemplazables desde el editor de temas (Shopify no permite subir archivos de imagen por API/CLI de tema) — mientras tanto se muestra el nombre de la tienda como texto con la tipografía elegida.
+`templates/product.json` (página de producto) agrega sobre la base de Dawn:
+- Fila de íconos de confianza bajo el botón de compra (sin químicos agresivos, apta para todo tipo de piel, envío a todo el Perú)
+- Pestañas desplegables: Modo de uso, Beneficios clave, Ficha técnica (50 ml, envase 10x10x10 cm), Envío y devoluciones
+
+El logo y las imágenes de producto/íconos son reemplazables desde el editor de temas (Shopify no permite subir archivos de imagen por API/CLI de tema) — mientras tanto se muestra el nombre de la tienda como texto con la tipografía elegida.
+
+**Pendiente:** no tengo el handle/URL exacto del producto ya publicado, así que los botones "Comprar ahora" de la home enlazan de forma segura a `shopify://collections/all` en vez de al producto directo — pásame el handle (o la URL del producto en el admin) para enlazarlo directo.
 
 ## Licencia
 

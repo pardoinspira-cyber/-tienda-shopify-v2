@@ -33,13 +33,57 @@
             "show_gift_card_recipient": true
           }
         },
+        "trust_icons": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "icon_1": "leaf",
+            "heading_1": "Sin químicos agresivos",
+            "icon_2": "heart",
+            "heading_2": "Apta para todo tipo de piel",
+            "icon_3": "truck",
+            "heading_3": "Envío a todo el Perú"
+          }
+        },
         "description": {
           "type": "description"
+        },
+        "usage_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Modo de uso",
+            "icon": "clipboard",
+            "content": "<p>Aplica una cantidad pequeña sobre el rostro limpio, por la mañana y por la noche, con un suave masaje hasta su absorción completa. Evita el contacto directo con los ojos.</p>"
+          }
+        },
+        "benefits_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Beneficios clave",
+            "icon": "star",
+            "content": "<ul><li>Reduce la apariencia de arrugas y mejora la firmeza de la piel.</li><li>Hidratación profunda y duradera, con textura ligera de absorción rápida.</li><li>Ayuda a aclarar manchas y unificar el tono de la piel.</li><li>Apta para todo tipo de piel, uso unisex.</li></ul>"
+          }
+        },
+        "specs_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Ficha técnica",
+            "icon": "box",
+            "content": "<p>Contenido: 50 ml.</p><p>Dimensiones del envase: 10 x 10 x 10 cm.</p>"
+          }
+        },
+        "shipping_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Envío y devoluciones",
+            "icon": "truck",
+            "content": "<p>Envíos a todo el Perú en 3 a 10 días hábiles. Tienes 15 días desde la entrega para solicitar un cambio o devolución.</p>"
+          }
         },
         "share": {
           "type": "share",
           "settings": {
-            "share_label": "Share"
+            "share_label": "Compartir"
           }
         }
       },
@@ -50,7 +94,12 @@
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
+        "trust_icons",
         "description",
+        "usage_tab",
+        "benefits_tab",
+        "specs_tab",
+        "shipping_tab",
         "share"
       ],
       "settings": {
@@ -79,7 +128,7 @@
     "related-products": {
       "type": "related-products",
       "settings": {
-        "heading": "You may also like",
+        "heading": "También te puede interesar",
         "heading_size": "h2",
         "products_to_show": 4,
         "columns_desktop": 4,
@@ -95,9 +144,5 @@
       }
     }
   },
-  "order": [
-    "main",
-    "disclosures",
-    "related-products"
-  ]
+  "order": ["main", "disclosures", "related-products"]
 }

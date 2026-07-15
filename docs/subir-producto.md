@@ -1,4 +1,6 @@
-# Subir tu producto a la tienda
+# Subir un producto nuevo a la tienda
+
+> Tu primer producto (la crema ENVISHA) ya está publicado en la tienda — esta guía es para cuando quieras agregar productos adicionales más adelante.
 
 No tengo acceso a la API de administración de la tienda desde este entorno (solo al tema, vía Theme Access/GitHub), así que la forma más simple y segura de publicar un producto es importarlo por CSV — no requiere ningún token adicional.
 
